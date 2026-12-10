@@ -1,12 +1,12 @@
-# Démarrage compose
+### Démarrage compose
 ```bash
 sudo docker compose up -d
 ```
-# Arrêt des containers
+### Arrêt des containers
 ```bash
 sudo docker stop $(sudo docker ps -a -q)
 ```
-# Delete des volumes
+### Delete des volumes
 ```bash
 sudo docker system prune --volumes
 ```
