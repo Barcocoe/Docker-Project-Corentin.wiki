@@ -10,6 +10,11 @@ sudo docker stop $(sudo docker ps -a -q)
 ```bash
 sudo docker system prune --volumes
 ```
+Cette commande supprime :
+- Les conteneurs arrêtés
+- Les réseaux inutilisés
+- Les images inutilisées
+- Les volumes inutilisés
 ### Liste des networks
 ```bash
 sudo docker network ls
