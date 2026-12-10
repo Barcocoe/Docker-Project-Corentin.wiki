@@ -1,4 +1,7 @@
-
+# Démmarage compose
+```bash
+sudo docker compose up -d
+```
 # Arrêt des containers
 ```bash
 sudo docker stop $(sudo docker ps -a -q)
