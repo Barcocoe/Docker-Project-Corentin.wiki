@@ -1,4 +1,4 @@
-# Démmarage compose
+# Démarrage compose
 ```bash
 sudo docker compose up -d
 ```
