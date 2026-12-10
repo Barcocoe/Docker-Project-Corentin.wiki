@@ -1,5 +1,9 @@
 
-# Arrêt de tous les containers
+# Arrêt des containers
 ```bash
 sudo docker stop $(sudo docker ps -a -q)
+```
+# Delete des volumes
+```bash
+sudo docker system prune --volumes
 ```
