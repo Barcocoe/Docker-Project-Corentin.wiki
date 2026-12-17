@@ -21,3 +21,8 @@ Tout sélectionner dans la table employees
 ```bash
 SELECT * FROM employees;
 ```
+
+### Delete
+```bash
+curl -i -X DELETE localhost/api/v1/employees/1
+```
