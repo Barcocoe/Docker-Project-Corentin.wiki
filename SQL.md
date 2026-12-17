@@ -1,4 +1,5 @@
 ### Install client sql
+-h : Container qui host la db
 ```bash
 docker exec -it ms-payroll-employees-post sh
 apt update
