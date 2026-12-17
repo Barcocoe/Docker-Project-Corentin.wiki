@@ -1,3 +1,7 @@
+### Get
+```bash
+curl -i -X DELETE localhost/api/v1/employees/1
+```
 ### Delete
 ```bash
 curl -i -X DELETE localhost/api/v1/employees/1
