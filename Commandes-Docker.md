@@ -35,3 +35,7 @@ Supprime toutes les images
 ```bash
 sudo docker image prune -a
 ```
+## Logs
+```bash
+docker compose logs -f <ms-name>
+```
