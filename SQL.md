@@ -6,3 +6,8 @@ apt update
 apt install -y mysql-client
 mysql -h ms-payroll-database -u payroll payroll -p
 ```
+### Api-Gateway (Alpine)
+```bash
+sudo docker exec -it ms-payroll-api-gateway sh
+apk update
+```
