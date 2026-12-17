@@ -1,3 +1,17 @@
+### Voir les tables
+```bash
+SHOW tables;
+```
+Tout sélectionner dans la table employees
+```bash
+SELECT * FROM employees;
+```
+
+### Delete
+```bash
+curl -i -X DELETE localhost/api/v1/employees/1
+```
+
 ### Install client sql
 -h : Container qui host la db
 ```bash
@@ -13,16 +27,4 @@ apk update
 apk add --no-cache mysql-client
 ```
 
-### Voir les tables
-```bash
-SHOW tables;
-```
-Tout sélectionner dans la table employees
-```bash
-SELECT * FROM employees;
-```
 
-### Delete
-```bash
-curl -i -X DELETE localhost/api/v1/employees/1
-```
