@@ -17,3 +17,6 @@ apk add --no-cache mysql-client
 ```bash
 SHOW tables;
 ```
+```bash
+SELECT * FROM employees;
+```
