@@ -1,3 +1,8 @@
+### Delete
+```bash
+curl -i -X DELETE localhost/api/v1/employees/1
+```
+
 ### Voir les tables
 ```bash
 SHOW tables;
@@ -5,11 +10,6 @@ SHOW tables;
 Tout sélectionner dans la table employees
 ```bash
 SELECT * FROM employees;
-```
-
-### Delete
-```bash
-curl -i -X DELETE localhost/api/v1/employees/1
 ```
 
 ## Install client sql
