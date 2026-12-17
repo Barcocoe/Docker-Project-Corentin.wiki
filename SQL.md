@@ -2,6 +2,12 @@
 ```bash
 curl -X GET localhost/api/v1/employees
 ```
+### Post
+```bash
+curl -i -X POST localhost/api/v1/employees \
+    -H "Content-type:application/json" \
+    -d "{\"name\": \"Russel George\", \"role\": \"gardener\"}"
+```
 ### Delete
 ```bash
 curl -i -X DELETE localhost/api/v1/employees/1
