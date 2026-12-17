@@ -12,7 +12,10 @@ Liste des IP par container :
 ```bash
 sudo docker inspect -f '{{.Name}}{{range $name, $network := .NetworkSettings.Networks}}{{printf "\n  Réseau : %s | IP : %s" $name $network.IPAddress}}{{end}}{{printf "\n"}}' $(sudo docker ps -q)
 ```
-
+### Arrêt des containers
+```bash
+sudo docker compose build <microservice-name>
+```
 ### Arrêt des containers
 ```bash
 sudo docker stop $(sudo docker ps -a -q)
