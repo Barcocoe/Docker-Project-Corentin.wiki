@@ -30,3 +30,8 @@ Cette commande supprime :
 - Les réseaux inutilisés
 - Les images inutilisées
 - Les volumes inutilisés
+
+Supprime toutes les images 
+```bash
+sudo docker image prune -a
+```
