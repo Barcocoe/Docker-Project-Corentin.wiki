@@ -13,10 +13,11 @@ apk update
 apk add --no-cache mysql-client
 ```
 
-### Voir tables
+### Voir les tables
 ```bash
 SHOW tables;
 ```
+Tout sélectionner dans la table employees
 ```bash
 SELECT * FROM employees;
 ```
