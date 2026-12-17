@@ -12,7 +12,7 @@ SELECT * FROM employees;
 curl -i -X DELETE localhost/api/v1/employees/1
 ```
 
-### Install client sql
+## Install client sql
 -h : Container qui host la db
 ```bash
 sudo docker exec -it ms-payroll-employees-post sh
