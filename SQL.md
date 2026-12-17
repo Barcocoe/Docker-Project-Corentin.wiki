@@ -12,3 +12,8 @@ sudo docker exec -it ms-payroll-api-gateway sh
 apk update
 apk add --no-cache mysql-client
 ```
+
+### Voir tables
+```bash
+SHOW tables;
+```
