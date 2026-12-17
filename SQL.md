@@ -1,6 +1,9 @@
-### Démarrage compose
+### Install client sql
 ```bash
-sudo docker compose up -d
+docker exec -it ms-payroll-employees-post sh
+apt update
+apt install -y mysql-client
+mysql -h ms-payroll-database -u payroll payroll -p
 ```
 
 ### Liste des networks
