@@ -1,7 +1,7 @@
 ### Install client sql
 -h : Container qui host la db
 ```bash
-docker exec -it ms-payroll-employees-post sh
+sudo docker exec -it ms-payroll-employees-post sh
 apt update
 apt install -y mysql-client
 mysql -h ms-payroll-database -u payroll payroll -p
